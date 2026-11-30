@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Campus Lost & Found</title>
+  <style>
+    body { font-family: Arial, sans-serif; background-color: #f4f4f9; padding: 20px; text-align: center; }
+    h1 { color: #232f3e; }
+    .container { max-width: 600px; margin: auto; background: white; padding: 20px; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+    .item { border-bottom: 1px solid #ddd; padding: 15px; text-align: left; }
+    .item:last-child { border-bottom: none; }
+    .status-lost { color: red; font-weight: bold; }
+    .status-found { color: green; font-weight: bold; }
+    .btn { background-color: #ff9900; color: white; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer; margin-top: 20px;}
+    .btn:hover { background-color: #e88b00; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🎒 Campus Lost & Found</h1>
+    <p>A centralized board to help students recover lost items on campus.</p>
+    
+    <div class="item">
+      <h3>Lost: Student ID Card</h3>
+      <p><strong>Location:</strong> Near Library</p>
+      <p><strong>Contact:</strong> 9876543210</p>
+      <p class="status-lost">Status: LOST</p>
+    </div>
+    
+    <div class="item">
+      <h3>Found: Blue Water Bottle</h3>
+      <p><strong>Location:</strong> Canteen Table 4</p>
+      <p><strong>Contact:</strong> 9123456780</p>
+      <p class="status-found">Status: FOUND</p>
+    </div>
+
+    <div class="item">
+      <h3>Lost: Scientific Calculator</h3>
+      <p><strong>Location:</strong> Lecture Hall B</p>
+      <p><strong>Contact:</strong> 9988776655</p>
+      <p class="status-lost">Status: LOST</p>
+    </div>
+
+    <button class="btn" onclick="alert('This is a prototype. In the full version, you would fill out a form to post an item!')">Report an Item</button>
+  </div>
+</body>
+</html>
